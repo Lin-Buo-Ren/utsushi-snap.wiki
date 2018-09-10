@@ -1,7 +1,7 @@
 ## Intent To Package: Snaps are Universal Linux Packages
 Dear maintainer(s), 
 
-[Snaps are universal Linux packages](https://snapcraft.io) that can be installed and run on many GNU+Linux distributions with ease.  I've been following the [Snapcrafters](https://forum.snapcraft.io/t/join-snapcrafters/1325) instructions and [have built a working snap on the Snap Store](https://snapcraft.io/utsushi), you may try it by running the following commands after [installing snapd](https://docs.snapcraft.io/core/install):
+[Snaps are universal Linux packages](https://snapcraft.io) that can be installed and run on many GNU+Linux distributions with ease.  I've been following the [Snapcrafters](https://forum.snapcraft.io/t/join-snapcrafters/1325) instructions and [have built a runnable snap on the Snap Store](https://snapcraft.io/utsushi), you may try it by running the following commands after [installing snapd](https://docs.snapcraft.io/core/install):
 
     # Install Snap #
     sudo snap install --channel=edge --devmode utsushi
